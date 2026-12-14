@@ -1,0 +1,7 @@
+{
+  "shots": [
+    { "scene": "street", "action": "spot", "seconds": 2, "caption": "Itu bas saya!" },
+    { "scene": "street", "action": "run", "seconds": 2.5, "caption": "Tunggu dulu!" },
+    { "scene": "street", "action": "wave", "seconds": 2.5, "caption": "Nasib baik sempat!" }
+  ]
+}

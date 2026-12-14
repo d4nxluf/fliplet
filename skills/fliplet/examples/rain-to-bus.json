@@ -1,0 +1,7 @@
+{
+  "shots": [
+    {"scene":"park","action":"rain","seconds":1.75,"caption":"Hujan pula!"},
+    {"scene":"park","action":"open","seconds":2.25,"caption":"Mujur bawa payung."},
+    {"scene":"street","action":"wave","seconds":3,"caption":"Bas! Tunggu saya!"}
+  ]
+}

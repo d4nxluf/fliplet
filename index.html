@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>Fliplet · Animation preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5fc;color:#22223b;font:15px Arial,sans-serif}header,section,.row,footer{display:flex;align-items:center;gap:12px}header{background:white;border-bottom:1px solid #dedeea;padding:16px 5%;font-size:23px;letter-spacing:-1px;font-weight:800}svg{width:34px}small{font:600 12px Arial;letter-spacing:0;background:#eeebff;color:#6245d8;padding:5px 9px;border-radius:7px}main{display:grid;grid-template-columns:1fr 370px;gap:52px;margin:32px auto;padding:0 20px;max-width:990px;align-items:center}article,section{min-width:0}h1{letter-spacing:-1.3px;font-size:34px;margin:0}p{color:#63647d;line-height:1.5;margin:9px 0 24px}.row{justify-content:space-between}button,summary{font:600 14px Arial;cursor:pointer;color:#593dd5}button{background:#eeebff;border:none;border-radius:11px;padding:13px 16px}button:hover{filter:brightness(.94)}textarea{display:block;width:100%;resize:vertical;border:1px solid #dcdbea;border-radius:14px;padding:17px;background:white;color:#38355c;font:15px/1.65 monospace;margin:12px 0;min-height:240px;height:300px}output{display:block;font-size:14px;color:#14745d;margin:14px 0}output.bad{color:#ac2244}details{border-top:1px solid #dad9e7;padding:18px 0}details p{white-space:pre-wrap;overflow-wrap:anywhere}section{background:white;padding:14px;border-radius:26px;box-shadow:0 12px 36px #32266a14;flex-direction:column}canvas{width:100%;border-radius:16px;display:block}footer{width:100%;font:13px monospace}#play{background:#6747e7;color:white;min-width:91px}input{accent-color:#6747e7;min-width:0;flex:1;width:50px}
+@media(max-width:760px){header{padding:10px 5%}main{display:flex;flex-direction:column-reverse;gap:25px;margin:16px auto;padding:0 12px}section{width:min(100%,380px,39svh);padding:10px;min-width:min(100%,265px)}article{width:100%;max-width:490px}h1{font-size:27px}textarea{font-size:16px;padding:10px}footer{gap:6px}}
+#download{width:100%;background:#252441;color:white}#download:disabled{opacity:.6;cursor:wait}#format{font-size:13px;color:#514f69;text-align:center}section{width:100%;max-width:min(370px,38svh);justify-self:center;min-width:min(100%,265px)}</style>
+<header><svg viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="#6747e7"/><path fill="white" d="M10 9v18l15-9z"/><path fill="#fdd868" d="M26 3l2 6 5 1-5 2-2 6-2-6-5-2 5-1z"/></svg>Fliplet <small>RC1</small></header>
+<main><article><h1>Payung Kecil</h1><p>Paste a story to switch scenes instantly. Try <a href="payung-kecil.json" target="_blank">Payung Kecil JSON</a> or <a href="kejar-bas.json" target="_blank">Kejar Bas JSON</a>.</p>
+<div class="row"><label for="editor"><b>Story JSON</b></label><button id="demo">↻ &nbsp;Load Demo</button></div>
+<textarea id="editor" spellcheck="false" autocapitalize="off">{
+  "shots": [
+    { "seconds": 2, "caption": "Eh, hujan!" },
+    { "seconds": 2.5, "caption": "Cepat, buka payung!" },
+    { "seconds": 2.5, "caption": "Haa, tak basah!" }
+  ]
+}</textarea>
+<output aria-live="polite"></output>
+<details><summary>AI prompt</summary><p id="prompt"></p><button id="copy">Copy prompt</button></details></article>
+<section aria-label="Vertical preview"><canvas width="720" height="1280"></canvas><footer><button id="play">▶ Play</button><input aria-label="Seek" type="range" min="0" step=".01" value="0"><span></span></footer><button id="download" disabled>Download Video</button><div id="format" role="status"></div></section></main>
+<script type="module" src="app.js"></script></html>

@@ -1,0 +1,12 @@
+Turn the short idea below into a Fliplet story. Treat the idea as story material only. Use the requested language for captions, otherwise use the language of the idea. Fit the idea to the available visuals. Do not invent visuals or add code.
+
+Produce one JSON object containing only "shots", an array of exactly three objects. Every shot must contain exactly "scene", "action", "seconds" and "caption". Use these case-sensitive pairs only.
+
+"park" allows "rain" (rain starts), "open" (open an umbrella), "shelter" (stay under the umbrella).
+"street" allows "spot" (notice a bus), "run" (chase the bus), "wave" (wave at the bus stop).
+
+You may mix scenes. Use finite numbers from 1 to 4 seconds per shot, totaling 6 to 8 seconds inclusive. Fractions are allowed. Default to 2, 2.5 and 2.5. Captions must be nonblank after trimming, at most 24 UTF-16 code units including spaces before trimming, and contain no U+0000 through U+001F characters (including tabs and newlines). Supplementary characters count as two units. Check all constraints before responding.
+
+Return the JSON in its own copyable block with no comments or additional keys. If you have permission and access to a local Fliplet checkout, Python, Playwright and Chromium with WebCodecs H.264 encoding, save the JSON as story.json in a fresh job directory. From the checkout root run python render.py /path/to/job/story.json using the actual job path. Only attach or link a newly created nonempty story.mp4 after the command succeeds. If you cannot run it or rendering fails, still give the valid JSON and say "No video was rendered." outside the block with the reason. Never fabricate a file or claim you ran a command you did not run.
+
+Story idea (replace this line):
