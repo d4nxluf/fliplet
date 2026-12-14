@@ -28,6 +28,8 @@ For a JSON-only response, copy just the JSON into a new story.json and run `pyth
 
 ## Optional MP3 narration
 
+Attach the final MP3 and story idea to an AI assistant with the full Fliplet package or access to the engine. The assistant prepares the JSON, runs the CLI and returns the MP4 when its environment supports execution and file delivery. Shot timing comes from JSON. Provide a transcript or timestamps if the assistant cannot inspect the audio for phrase timing.
+
 Install FFmpeg with MP3 decoding and AAC encoding plus ffprobe on PATH for narrated CLI output. Use a local recording supplied for this story.
 
 ```sh
