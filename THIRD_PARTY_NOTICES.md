@@ -9,7 +9,7 @@ Both JavaScript libraries are loaded locally. Their complete, unchanged copyrigh
 
 ## Local differences from the npm archives
 
-- MP4 — omitted the unused AAC descriptor function and its dispatch entry. The upstream function cites an external answer whose contribution was not independently verified. Fliplet exports silent video.
+- MP4 — omitted the unused AAC descriptor function and its dispatch entry. The upstream function cites an external answer whose contribution was not independently verified. The browser exports silent video. Optional CLI narration uses an external FFmpeg installation.
 - WebM — the segment duration field accepts an explicit durationMs value so the last frame interval is counted.
 
 The packaged modules were compared with these upstream builds after applying only those differences. No type packages are bundled.
